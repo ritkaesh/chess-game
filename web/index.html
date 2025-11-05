@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chess Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <header>
+        <h1>Chess Game</h1>
+        <p>Play a full chess game directly in your browser or via the Python CLI.</p>
+      </header>
+      <section class="board-container">
+        <div id="board" class="board" aria-label="Chess board"></div>
+        <div class="controls">
+          <p id="status" class="status">White to move</p>
+          <button id="reset">Reset game</button>
+          <div class="legend">
+            <p><span class="swatch legal"></span> Legal move</p>
+            <p><span class="swatch capture"></span> Capture</p>
+          </div>
+        </div>
+      </section>
+      <section class="moves" aria-live="polite">
+        <h2>Move history</h2>
+        <ol id="history"></ol>
+      </section>
+      <section class="instructions">
+        <h2>How to play</h2>
+        <p>
+          Click a piece to see its available moves. Click a highlighted square to move.
+          Promotions will prompt you for the piece type (Q, R, B, or N). The board will
+          automatically detect check, checkmate, and stalemate situations.
+        </p>
+        <p>
+          From the command line run <code>python -m app.game</code> to play the same rule
+          engine in the terminal.
+        </p>
+      </section>
+    </main>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
